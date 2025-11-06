@@ -13,29 +13,23 @@ export default function Services() {
       icon: "📊",
       link: "/services/investment",
     },
+    
     {
       id: 2,
-      title: "Accompagnement Complet des Investisseurs",
-      description: "End-to-End pour investisseurs marocains et internationaux",
-      icon: "🌍",
-      link: "/services/investment",
-    },
-    {
-      id: 3,
       title: "Transformation Digitale",
       description: "Digitalisation et restructuration des processus",
       icon: "💻",
       link: "/services/digital",
     },
     {
-      id: 4,
+      id: 3,
       title: "Formation & Développement",
       description: "Développement des talents et renforcement des compétences",
       icon: "📚",
       link: "/services/training",
     },
     {
-      id: 5,
+      id: 4,
       title: "Recrutement Stratégique",
       description: "Acquisition de talents stratégiques pour votre entreprise",
       icon: "👥",

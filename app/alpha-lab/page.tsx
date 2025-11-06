@@ -3,6 +3,7 @@
 import Navigation from "@/components/navigation"
 import Footer from "@/components/footer"
 import { Button } from "@/components/ui/button"
+import Link from "next/link"
 
 export default function AlphaLab() {
   return (
@@ -25,36 +26,34 @@ export default function AlphaLab() {
       {/* Main Content */}
       <section className="py-20 px-4 md:px-8">
         <div className="max-w-4xl mx-auto">
-          {/* Qu'est-ce que ABL */}
           <div className="mb-16 animate-fadeInUp">
-            <h2 className="text-4xl font-bold text-blue-600 mb-8">Alpha Bonus Lab t&apos;accompagne</h2>
+            <h2 className="text-4xl font-bold text-blue-600 mb-8">
+              Alpha Bonus Lab t&apos;accompagne dans toutes les étapes de ton développement !
+            </h2>
             <p className="text-lg leading-relaxed text-gray-700 mb-6">
-              Alpha Bonus Lab t&apos;accompagne dans toutes les étapes de ton développement ! Qu&apos;il s&apos;agisse de structurer
-              ton idée, de valider ton marché, de lancer ta première version ou de scaler rapidement, nous sommes là
-              pour te soutenir.
+              Nous t&apos;offrons un accompagnement complet pour transformer tes ambitions en succès concrets.
             </p>
           </div>
 
-          {/* Ce qu'on t'offre */}
           <div className="mb-16">
             <h3 className="text-3xl font-bold text-orange-500 mb-8 animate-slideInFromLeft">Nous t&apos;offrons :</h3>
             <div className="grid md:grid-cols-2 gap-8">
               {[
                 {
-                  title: "Accompagnement Sur Mesure",
+                  title: "Un accompagnement sur mesure",
                   desc: "Pour structurer ton projet et accélérer ta croissance",
                 },
                 {
-                  title: "Programme Adapté",
-                  desc: "D'incubation et d'accélération conçu pour ton secteur d'activité",
+                  title: "Un programme d'incubation et d'accélération",
+                  desc: "Adapté à ton secteur",
                 },
                 {
-                  title: "Services de Domiciliation",
-                  desc: "Et de mise en réseau avec les acteurs clés de l'écosystème marocain",
+                  title: "Des services de domiciliation",
+                  desc: "Et de mise en réseau",
                 },
                 {
-                  title: "Communauté Dynamique",
-                  desc: "D'entrepreneurs issus de divers secteurs qui partagent tes ambitions",
+                  title: "Une communauté d'entrepreneurs",
+                  desc: "Issus de divers secteurs d'activité, qui partagent les mêmes ambitions",
                 },
               ].map((item, idx) => (
                 <div
@@ -68,25 +67,25 @@ export default function AlphaLab() {
             </div>
           </div>
 
-          {/* Force du collectif */}
           <div className="bg-gradient-to-r from-orange-50 to-blue-50 p-10 rounded-lg mb-16 animate-fadeInUp border-2 border-orange-200">
-            <h3 className="text-3xl font-bold text-blue-600 mb-6">La Force du Collectif</h3>
+            <h3 className="text-3xl font-bold text-blue-600 mb-6">
+              Chez ALPHABONUS LAB, nous croyons en la force du collectif :
+            </h3>
             <p className="text-lg leading-relaxed text-gray-700 mb-6">
-              Chez ALPHABONUS LAB, nous croyons en la force du collectif. Nos startups et entreprises collaborent au
-              sein de pôles économiques dynamiques, favorisant les synergies, l&apos;innovation et les opportunités
-              d&apos;affaires.
-            </p>
-            <p className="text-lg font-semibold text-orange-600">
-              Au-delà de l&apos;incubation traditionnelle, nous construisons un écosystème où tes idées peuvent vraiment
-              s&apos;épanouir et se concrétiser.
+              Nos startups et entreprises collaborent au sein de pôles économiques dynamiques, favorisant les synergies,
+              l&apos;innovation et les opportunités d&apos;affaires.
             </p>
           </div>
 
-          {/* CTA */}
-          <div className="text-center">
-            <Button className="bg-orange-500 hover:bg-orange-600 text-white px-10 py-6 text-lg rounded-lg animate-pulse-glow">
-              Rejoins Notre Communauté
-            </Button>
+          <div className="text-center mb-8">
+            <p className="text-lg font-semibold text-blue-600 mb-8">
+              Rejoins une communauté ambitieuse et collaborative, et fais passer ton projet au niveau supérieur !
+            </p>
+            <Link href="/contact">
+              <Button className="bg-orange-500 hover:bg-orange-600 text-white px-10 py-6 text-lg rounded-lg animate-pulse-glow">
+                Remplir le formulaire d&apos;inscription
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
