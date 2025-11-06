@@ -1,0 +1,11 @@
+{
+  // ✅ Langue française activée pour le correcteur orthographique
+  "cSpell.language": "fr,en",
+  "cSpell.dictionaries": ["fr", "en"],
+  "cSpell.words": ["AlphaBonus", "couleurs", "personnalisées", "Remplacé"],
+
+  // ✅ Formatage automatique à la sauvegarde (facultatif)
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "typescript.tsdk": "node_modules/typescript/lib"
+}
