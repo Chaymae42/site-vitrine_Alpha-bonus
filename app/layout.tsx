@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   title: "AlphaBonus - Partenaire de Confiance pour l'Investissement au Maroc",
   description:
     "Accompagner et développer vos projets au Maroc. Direction d'investissement, transformation digitale, formation et recrutement stratégique.",
-  generator: "v0.app",
 };
 
 export default function RootLayout({

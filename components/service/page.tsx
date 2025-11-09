@@ -1,7 +1,5 @@
 "use client"
 
-import Navigation from "@/components/navigation"
-import Footer from "@/components/footer"
 import Link from "next/link"
 
 export default function Services() {
@@ -13,7 +11,7 @@ export default function Services() {
       icon: "📊",
       link: "/services/investment",
     },
-    
+
     {
       id: 2,
       title: "Transformation Digitale",
@@ -38,8 +36,8 @@ export default function Services() {
   ]
 
   return (
+    <section id="services" >
     <main className="w-full">
-      <Navigation />
 
       <section className="min-h-screen py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
@@ -63,7 +61,7 @@ export default function Services() {
         </div>
       </section>
 
-      <Footer />
     </main>
+    </section>
   )
 }
