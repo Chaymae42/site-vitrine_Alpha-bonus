@@ -97,15 +97,6 @@ export default function About() {
                       <h3 className="text-2xl font-bold text-blue-700 mb-4 flex items-center gap-x-4">
 
                         Nos Valeurs
-                         {/* Icône GIF pour la Vision */}
-                        <div className="w-10 h-10 mr-3 relative"> {/* Ajoutez relative pour Image fill */}
-                          <Image
-                            src="/lottie-animations/idea Bulb.gif" // Chemin vers votre GIF
-                            alt="Icône Vision"
-                            fill
-                            unoptimized
-                          />
-                        </div>
                         </h3>
                         Notre action est guidée par quatre piliers fondamentaux
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
