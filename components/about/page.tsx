@@ -94,7 +94,8 @@ export default function About() {
                   {/* Right: Cartes (flip) */}
                   <div className="order-1 md:order-2">
                     <div className="animate-slideInFromRight">
-                      <h3 className="text-2xl font-bold text-blue-700 mb-8 flex items-center gap-x-4">
+                      <h3 className="text-2xl font-bold text-blue-700 mb-4 flex items-center gap-x-4">
+
                         Nos Valeurs
                          {/* Icône GIF pour la Vision */}
                         <div className="w-10 h-10 mr-3 relative"> {/* Ajoutez relative pour Image fill */}
