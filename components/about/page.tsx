@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
-
+import { motion } from "framer-motion";
 import { FadeInSection } from "../fade-in-section";
 import Image from "next/image";
+import Lottie from "lottie-react";
+
 
 export default function About() {
   return (
@@ -68,8 +70,19 @@ export default function About() {
                     </h2>
                     {/* Vision */}
                     <div className="mb-16 animate-slideInFromLeft">
-                      <h3 className="text-2xl font-bold text-blue-700 mb-4">
-                        Notre Vision </h3>
+                      <h3 className="text-2xl font-bold text-blue-700 mb-4 flex items-center gap-x-4">
+
+                        Notre Vision
+                        {/* Icône GIF pour la Vision */}
+                        <div className="w-10 h-10 ml-3 relative"> {/* Ajoutez relative pour Image fill */}
+                          <Image
+                            src="/lottie-animations/Eye blinking.gif" // Chemin vers votre GIF
+                            alt="Icône Vision"
+                            fill
+                            unoptimized
+                          />
+                        </div>
+                        </h3>
                     <p className="text-lg text-gray-700">
                       Notre vision est de devenir le partenaire de référence pour
                       les entreprises et investisseurs, contribuant activement à un
@@ -81,8 +94,17 @@ export default function About() {
                   {/* Right: Cartes (flip) */}
                   <div className="order-1 md:order-2">
                     <div className="animate-slideInFromRight">
-                      <h3 className="text-2xl font-bold text-blue-700 mb-8">
+                      <h3 className="text-2xl font-bold text-blue-700 mb-8 flex items-center gap-x-4">
                         Nos Valeurs
+                         {/* Icône GIF pour la Vision */}
+                        <div className="w-10 h-10 mr-3 relative"> {/* Ajoutez relative pour Image fill */}
+                          <Image
+                            src="/lottie-animations/idea Bulb.gif" // Chemin vers votre GIF
+                            alt="Icône Vision"
+                            fill
+                            unoptimized
+                          />
+                        </div>
                         </h3>
                         Notre action est guidée par quatre piliers fondamentaux
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
