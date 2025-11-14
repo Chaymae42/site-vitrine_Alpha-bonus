@@ -1,5 +1,7 @@
 "use client";
 
+import { useState } from "react";
+
 import { FadeInSection } from "../fade-in-section";
 import Image from "next/image";
 
@@ -58,62 +60,60 @@ export default function About() {
             {/* Vision & Valeurs */}
             <FadeInSection>
               <div className="mb-20">
-                <h2 className="text-4xl font-bold text-orange-500 mb-12">
-                  Notre Engagement : Vision, Valeurs et Avantages
-                </h2>
+                <div className="grid md:grid-cols-2 gap-8 items-start">
+                  {/* Left: Titre + intro */}
+                  <div className="order-2 md:order-1">
+                    <h2 className="text-4xl font-bold text-orange-500 mb-6">
+                      Notre Engagement : Vision, Valeurs et Avantages
+                    </h2>
+                    {/* Vision */}
+                    <div className="mb-16 animate-slideInFromLeft">
+                      <h3 className="text-2xl font-bold text-blue-700 mb-4">
+                        Notre Vision </h3>
+                    <p className="text-lg text-gray-700">
+                      Notre vision est de devenir le partenaire de référence pour
+                      les entreprises et investisseurs, contribuant activement à un
+                      tissu économique marocain plus compétitif, innovant et durable.
+                    </p>
+                  </div>
+                  </div>
 
-                {/* Vision */}
-                <div className="mb-16 animate-slideInFromLeft">
-                  <h3 className="text-2xl font-bold text-blue-700 mb-4">
-                    Notre Vision
-                  </h3>
-                  <p className="text-lg leading-relaxed text-gray-700">
-                    Notre vision est de devenir le partenaire de référence pour
-                    les entreprises et investisseurs, contribuant activement à
-                    un tissu économique marocain plus compétitif, innovant et
-                    durable.
-                  </p>
-                </div>
-
-                {/* Valeurs */}
-                <div className="animate-slideInFromRight">
-                  <h3 className="text-2xl font-bold text-blue-700 mb-8">
-                    Nos Valeurs
-                  </h3>
-                  <div className="grid md:grid-cols-2 gap-8 group">
-                    {[
-                      {
-                        title: "Excellence",
-                        desc: "Garantir des prestations de qualité, adaptées et mesurables.",
-                      },
-                      {
-                        title: "Proximité",
-                        desc: "Comprendre les besoins réels de chaque client et instaurer une relation de confiance durable.",
-                      },
-                      {
-                        title: "Innovation",
-                        desc: "Proposer des solutions modernes et efficaces, notamment dans la transformation digitale.",
-                      },
-                      {
-                        title: "Engagement",
-                        desc: "Accompagner nos clients de manière End-to-End jusqu'à la pleine réalisation de leurs projets.",
-                      },
-                    ].map((valeur, idx) => (
-                      <div
-                        key={idx}
-                        className="bg-blue-50 p-6 rounded-lg border-l-4 border-orange-500 
-                          transition-all duration-300 ease-in-out
-                          hover:scale-105 hover:shadow-xl hover:z-10
-                          group-hover:opacity-50 hover:!opacity-100"
-                      >
-                        <h4 className="text-xl font-bold text-blue-700 mb-3">
-                          {valeur.title}
-                        </h4>
-                        <p className="text-gray-700">{valeur.desc}</p>
-                      </div>
-                    ))}
+                  {/* Right: Cartes (flip) */}
+                  <div className="order-1 md:order-2">
+                    <div className="animate-slideInFromRight">
+                      <h3 className="text-2xl font-bold text-blue-700 mb-8">
+                        Nos Valeurs
+                        </h3>
+                        Notre action est guidée par quatre piliers fondamentaux
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                      {[
+                        {
+                          title: "Excellence",
+                          desc: "Garantir des prestations de qualité, adaptées et mesurables.",
+                        },
+                        {
+                          title: "Proximité",
+                          desc: "Comprendre les besoins réels de chaque client et instaurer une relation de confiance durable.",
+                        },
+                        {
+                          title: "Innovation",
+                          desc: "Proposer des solutions modernes et efficaces, notamment dans la transformation digitale.",
+                        },
+                        {
+                          title: "Engagement",
+                          desc: "Accompagner nos clients de manière End-to-End jusqu'à la pleine réalisation de leurs projets.",
+                        },
+                      ].map((valeur, idx) => (
+                        <FlipCard
+                          key={idx}
+                          title={valeur.title}
+                          desc={valeur.desc}
+                        />
+                      ))}
+                    </div>
                   </div>
                 </div>
+              </div>
               </div>
             </FadeInSection>
 
@@ -142,5 +142,72 @@ export default function About() {
         </section>
       </main>
     </section>
+  );
+}
+
+function FlipCard({ title, desc }: { title: string; desc: string }) {
+  const [flipped, setFlipped] = useState(false);
+
+  return (
+    <div
+      className="flip-card w-full h-40 md:h-36"
+      onClick={() => setFlipped((s) => !s)}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") setFlipped((s) => !s);
+      }}
+      aria-pressed={flipped}
+    >
+      <div className={`flip-inner ${flipped ? "flipped" : ""}`}>
+        {/* Front */}
+        <div className="flip-front bg-blue-50 border-l-4 border-orange-500 rounded-lg p-5 flex items-center justify-center">
+          <h4 className="text-lg font-semibold text-blue-700">{title}</h4>
+        </div>
+
+        {/* Back */}
+        <div className="flip-back bg-white border rounded-lg p-4 shadow-md flex items-center justify-center">
+          <p className="text-gray-700 text-sm">{desc}</p>
+        </div>
+      </div>
+
+      <style jsx>{`
+        .flip-card {
+          perspective: 1000px;
+          cursor: pointer;
+        }
+        .flip-inner {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          transition: transform 0.65s cubic-bezier(0.2, 1, 0.3, 1);
+          transform-style: preserve-3d;
+        }
+        /* hover flip for non-touch devices */
+        .flip-card:hover .flip-inner {
+          transform: rotateY(180deg);
+        }
+        .flip-inner.flipped {
+          transform: rotateY(180deg);
+        }
+        .flip-front,
+        .flip-back {
+          position: absolute;
+          inset: 0;
+          backface-visibility: hidden;
+          -webkit-backface-visibility: hidden;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 0.5rem;
+        }
+        .flip-front {
+          transform: rotateY(0deg);
+        }
+        .flip-back {
+          transform: rotateY(180deg);
+        }
+      `}</style>
+    </div>
   );
 }

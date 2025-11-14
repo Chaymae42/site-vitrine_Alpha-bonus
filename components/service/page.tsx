@@ -1,17 +1,18 @@
-"use client"
+"use client";
 
-import Link from "next/link"
+import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function Services() {
   const services = [
     {
       id: 1,
       title: "Direction d'investissement & Subventions",
-      description: "Accompagnement pour l'obtention des primes et subventions étatiques",
+      description:
+        "Accompagnement pour l'obtention des primes et subventions étatiques",
       icon: "📊",
       link: "/services/investment",
     },
-
     {
       id: 2,
       title: "Transformation Digitale",
@@ -33,35 +34,78 @@ export default function Services() {
       icon: "👥",
       link: "/services/recruitment",
     },
-  ]
+  ];
+
+  const container = {
+    hidden: {},
+    show: {
+      transition: { staggerChildren: 0.12 },
+    },
+  };
+
+  const item = {
+    hidden: { opacity: 0, y: 20 },
+    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  };
 
   return (
-    <section id="services" >
-    <main className="w-full">
+    <section id="services">
+      <main className="w-full">
+        <section className="min-h-screen py-20 px-4 md:px-8">
+          <div className="max-w-6xl mx-auto">
+            <motion.div
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.3 }}
+              variants={container}
+              className="text-center mb-16"
+            >
+              <motion.h1
+                variants={item}
+                className="text-5xl font-bold text-blue-600 mb-6 animate-fadeInUp"
+              >
+                __Nos Services__
+              </motion.h1>
 
-      <section className="min-h-screen py-20 px-4 md:px-8">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-5xl font-bold text-blue-600 mb-6 text-center animate-fadeInUp">Nos Services</h1>
-          <p className="text-xl text-gray-600 text-center mb-16 animate-slideInFromLeft">
-            Découvrez nos solutions complètes et intégrées pour votre succès
-          </p>
+              <motion.p variants={item} className="text-xl text-gray-600">
+                Découvrez nos solutions complètes et intégrées pour votre succès
+              </motion.p>
+            </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service) => (
-              <Link key={service.id} href={service.link}>
-                <div className="bg-white border-2 border-blue-200 rounded-lg p-8 hover:shadow-lg hover:border-orange-500 transition-all cursor-pointer transform hover:scale-105 animate-fadeInUp">
-                  <div className="text-5xl mb-4">{service.icon}</div>
-                  <h3 className="text-2xl font-bold text-blue-600 mb-3">{service.title}</h3>
-                  <p className="text-gray-600 mb-4">{service.description}</p>
-                  <span className="text-orange-500 font-bold hover:text-orange-600">En savoir plus →</span>
-                </div>
-              </Link>
-            ))}
+            <motion.div
+              variants={container}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.2 }}
+              className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+            >
+              {services.map((service) => (
+                <motion.div key={service.id} variants={item}>
+                  <Link href={service.link} passHref legacyBehavior>
+                    <motion.a
+                      whileHover={{ scale: 1.03 }}
+                      whileTap={{ scale: 0.98 }}
+                      transition={{ type: "spring", stiffness: 300, damping: 20 }}
+                      className="block bg-white border-2 border-blue-200 rounded-lg p-8 hover:shadow-lg hover:border-orange-500 transition-all cursor-pointer transform"
+                    >
+                      <div className="text-5xl mb-4">{service.icon}</div>
+<h3 className="text-2xl font-bold mb-3" style={{ color: "#4E6182" }}>
+                          {service.title}
+                      </h3>
+                      <p className="text-gray-600 mb-4">
+                        {service.description}
+                      </p>
+                      <span className="text-orange-500 font-bold hover:text-orange-600">
+                        En savoir plus →
+                      </span>
+                    </motion.a>
+                  </Link>
+                </motion.div>
+              ))}
+            </motion.div>
           </div>
-        </div>
-      </section>
-
-    </main>
+        </section>
+      </main>
     </section>
-  )
+  );
 }

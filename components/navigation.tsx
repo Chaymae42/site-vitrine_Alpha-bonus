@@ -1,52 +1,74 @@
-"use client"
+"use client";
 
-import { useState } from "react"
+import { useState, useEffect } from "react";
 import PillNav from "./PillNav";
 
 const Navigation = () => {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 50);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId)
+    const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: "smooth" })
+      element.scrollIntoView({ behavior: "smooth" });
     }
-    setMobileMenuOpen(false)
-  }
-
-
+    setMobileMenuOpen(false);
+  };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 bg-transparent shadow-md z-50">
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        scrolled ? "bg-[#4E6182] shadow-md" : "bg-transparent"
+      }`}
+    >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-
-
         {/* PillNav Component */}
         <div className="hidden md:block">
           <PillNav
-          logo="/logo.jpeg"
+            logo="/logo.webp"
             items={[
-              { label: 'Home', href: '#accueil' },
-              { label: 'About', href: '#about' },
-              { label: 'Services', href: '#services' },
-              { label: 'Alpha Bonus Lab', href: '#abl' },
-              { label: 'Blog', href: '#blog' },
-              { label: 'Contact', href: '#contact' }
+              { label: "Home", href: "#accueil" },
+              { label: "About", href: "#about" },
+              { label: "Services", href: "#services" },
+              { label: "Alpha Bonus Lab", href: "#abl" },
+              { label: "Blog", href: "#blog" },
+              { label: "Contact", href: "#contact" },
             ]}
             activeHref="#accueil"
             className="custom-nav"
             ease="power2.easeOut"
-            baseColor="#E9550C"
-            pillColor="#4E6182"
-            hoveredPillTextColor="##4E6182"
-            pillTextColor="#E9550C"
+            baseColor="#ffffff"
+            pillColor="#E9550C"
+            hoveredPillTextColor="#4E6182"
+            pillTextColor="#ffffff"
           />
-          </div>
+        </div>
 
         {/* Mobile Menu Button */}
-        <button className="md:hidden" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
-          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+        <button
+          className="md:hidden"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
+          <svg
+            className="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M4 6h16M4 12h16M4 18h16"
+            />
           </svg>
         </button>
       </div>
@@ -92,7 +114,7 @@ const Navigation = () => {
         </div>
       )}
     </nav>
-  )
-}
+  );
+};
 
-export default Navigation
+export default Navigation;
