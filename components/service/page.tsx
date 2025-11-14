@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion"; // Importez Variants
 import Link from "next/link";
 
 export default function Services() {
@@ -36,16 +36,24 @@ export default function Services() {
     },
   ];
 
-  const container = {
+  // Typez explicitement les variants
+  const container: Variants = {
     hidden: {},
     show: {
       transition: { staggerChildren: 0.12 },
     },
   };
 
-  const item = {
+  const item: Variants = {
     hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+    show: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.6,
+        ease: "easeOut", // "easeOut" est une chaîne d'easing valide
+      },
+    },
   };
 
   return (
@@ -61,7 +69,7 @@ export default function Services() {
               className="text-center mb-16"
             >
               <motion.h1
-                variants={item}
+                variants={item} // Ici, utilisez item pour la variante de h1
                 className="text-5xl font-bold text-blue-600 mb-6 animate-fadeInUp"
               >
                 __Nos Services__
@@ -89,8 +97,8 @@ export default function Services() {
                       className="block bg-white border-2 border-blue-200 rounded-lg p-8 hover:shadow-lg hover:border-orange-500 transition-all cursor-pointer transform"
                     >
                       <div className="text-5xl mb-4">{service.icon}</div>
-<h3 className="text-2xl font-bold mb-3" style={{ color: "#4E6182" }}>
-                          {service.title}
+                      <h3 className="text-2xl font-bold mb-3" style={{ color: "#4E6182" }}>
+                        {service.title}
                       </h3>
                       <p className="text-gray-600 mb-4">
                         {service.description}
