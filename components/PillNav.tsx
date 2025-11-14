@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import type { StaticImageData } from "next/image";
 
 type Item = { label: string; href: string };
@@ -40,7 +40,10 @@ export default function PillNav({
   pillTextColor = "#E9550C",
 }: PillNavProps) {
   const router = useRouter();
+  const pathname = usePathname();
   const [active, setActive] = useState<string>(activeHref ?? items[0].href);
+
+
 
   // CLICK handler (scroll or route)
   const handleClick = (href: string) => {
@@ -96,11 +99,16 @@ export default function PillNav({
     };
   }, [items]);
 
+  // Ne pas afficher la navbar sur les pages /services
+  if (pathname?.startsWith("/services")) {
+    return null;
+  }
+
   return (
     <nav className={`flex items-center gap-4 ${className}`}>
       {logo && (
         <div className="flex-shrink-0">
-          <Image src={logo} alt={logoAlt} width={40} height={40} className="object-contain" />
+          <Image src={logo} alt={logoAlt} width={100} height={100} className="object-contain" />
         </div>
       )}
 

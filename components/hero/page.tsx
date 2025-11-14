@@ -30,8 +30,8 @@ const Hero = () => {
               </p>
               <Button
                 onClick={scrollToServices}
-                className="text-white px-8 py-6 text-lg rounded-lg animate-pulse-glow bg-orange-600 hover:bg-orange-700 transition-colors"
-              >
+  className="px-8 py-6 text-lg rounded-lg border-2 border-orange-600 text-orange-600 bg-transparent hover:bg-orange-600 hover:text-white transition-all duration-300"
+>
                 DÉCOUVRIR NOS SERVICES
               </Button>
             </div>

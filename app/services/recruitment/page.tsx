@@ -2,14 +2,24 @@
 
 import Navigation from "@/components/navigation"
 import Footer from "@/components/footer"
+import { useRouter } from "next/navigation";
+
 
 export default function RecruitmentServices() {
+  const router = useRouter();
   return (
     <main className="w-full">
       <Navigation />
 
       <section className="min-h-screen py-20 px-4 md:px-8">
         <div className="max-w-4xl mx-auto">
+          {/* Bouton Retour simple */}
+      <button
+      onClick={() => router.back()}
+      className="mb-6 text-orange-600 font-semibold"
+    >
+      ← Retour
+    </button>
           <h1 className="text-5xl font-bold text-blue-600 mb-8 animate-fadeInUp">Acquisition de Talents Stratégiques </h1>
 
           <p className="text-xl leading-relaxed text-gray-700 mb-12 animate-slideInFromLeft">
