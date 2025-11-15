@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Contact from './contact/page';
 
 export default function Footer() {
 return (
@@ -10,6 +11,11 @@ return (
           {/* Logo & Description */}
         <div>
             <div className="flex items-center gap-2 mb-4">
+                <img
+            src="/logo.webp"
+            alt="Logo d'entreprise"
+            className="h-10 md:h-12"
+                />
             </div>
             <p className="text-gray-400 text-sm">
             Votre partenaire de confiance pour l investissement et la croissance au Maroc
@@ -38,6 +44,12 @@ return (
             <li>
                 <Link href="/alpha-lab" className="hover:text-orange-500 transition-colors">
                 Alpha Lab
+                </Link>
+            </li>
+
+            <li>
+                <Link href="/contact" className="hover:text-orange-500 transition-colors">
+                Contact
                 </Link>
             </li>
             </ul>

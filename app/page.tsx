@@ -5,7 +5,7 @@ import About from "@/components/about/page"
 import Services from "@/components/service/page"
 import ABLSection from "@/components/alpha-lab/page"
 //import Blog from "@/components/Blob/page"
-//import Contact from "@/components/contact"
+import Contact from "@/components/contact/page"
 import Footer from "@/components/footer"
 
 export default function Home() {
@@ -16,8 +16,8 @@ export default function Home() {
       <About />
       <Services />
       <ABLSection />
-     {/*<Blog />
-      <Contact />*/}
+     {/*<Blog />*/}
+      <Contact />
       <Footer />
     </main>
   )

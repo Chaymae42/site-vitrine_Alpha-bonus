@@ -16,8 +16,8 @@ const Hero = () => {
         {/* Hero Section */}
         <section className="background">
           <div className="max-w-5xl mx-auto p-8">
-            <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto">
-              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 animate-fadeInUp">
+            <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto mt-16">
+              <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 animate-fadeInUp" style={{ lineHeight: '1.4' }}>
                 Accompagner et Développer Vos Projets au Maroc, de A à Z
               </h1>
               <p className="text-lg md:text-xl text-white mb-8 animate-slideInFromLeft">
