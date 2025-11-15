@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, Variants } from "framer-motion"; // Importez Variants
+import { motion, Variants } from "framer-motion";
 import Link from "next/link";
 
 export default function Services() {

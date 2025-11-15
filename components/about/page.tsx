@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { motion } from "framer-motion";
 import { FadeInSection } from "../fade-in-section";
 import Image from "next/image";
 import Lottie from "lottie-react";
