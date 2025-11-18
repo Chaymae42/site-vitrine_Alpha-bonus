@@ -15,7 +15,7 @@ export default function About() {
             {/* Qui sommes-nous */}
             <FadeInSection>
               <div className="mb-20">
-                <h1 className="text-5xl font-bold text-blue-800 mb-8">
+                <h1 className="text-5xl font-bold mb-8 text-[#E9550C] text-center ">
                   Qui Sommes-Nous ?
                 </h1>
                 <div className="grid md:grid-cols-2 gap-8 items-center">
@@ -58,77 +58,79 @@ export default function About() {
               </div>
             </FadeInSection>
 
-            {/* Vision & Valeurs */}
-            <FadeInSection>
-              <div className="mb-20">
-                <div className="grid md:grid-cols-2 gap-8 items-start">
-                  {/* Left: Titre + intro */}
-                  <div className="order-2 md:order-1">
-                    <h2 className="text-4xl font-bold text-orange-500 mb-6">
-                      Notre Engagement : Vision, Valeurs et Avantages
-                    </h2>
-                    {/* Vision */}
-                    <div className="mb-16 animate-slideInFromLeft">
-                      <h3 className="text-2xl font-bold text-blue-700 mb-4 flex items-center gap-x-4">
+           {/* Vision & Valeurs */}
+<FadeInSection>
+  <div className="mb-20">
 
-                        Notre Vision
-                        {/* Icône GIF pour la Vision */}
-                        <div className="w-10 h-10 ml-3 relative"> {/* Ajoutez relative pour Image fill */}
-                          <Image
-                            src="/lottie-animations/Eye blinking.gif" // Chemin vers votre GIF
-                            alt="Icône Vision"
-                            fill
-                            unoptimized
-                          />
-                        </div>
-                        </h3>
-                    <p className="text-lg text-gray-700">
-                      Notre vision est de devenir le partenaire de référence pour
-                      les entreprises et investisseurs, contribuant activement à un
-                      tissu économique marocain plus compétitif, innovant et durable.
-                    </p>
-                  </div>
-                  </div>
+    {/* SECTION VISION */}
+    <div className="mb-20 animate-slideInFromLeft">
 
-                  {/* Right: Cartes (flip) */}
-                  <div className="order-1 md:order-2">
-                    <div className="animate-slideInFromRight">
-                      <h3 className="text-2xl font-bold text-blue-700 mb-4 flex items-center gap-x-4">
+      <h2 className="text-4xl font-bold text-[#E9550C] mb-4 flex items-center justify-center gap-x-4">
+        Notre Vision
 
-                        Nos Valeurs
-                        </h3>
-                        Notre action est guidée par quatre piliers fondamentaux
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                      {[
-                        {
-                          title: "Excellence",
-                          desc: "Garantir des prestations de qualité, adaptées et mesurables.",
-                        },
-                        {
-                          title: "Proximité",
-                          desc: "Comprendre les besoins réels de chaque client et instaurer une relation de confiance durable.",
-                        },
-                        {
-                          title: "Innovation",
-                          desc: "Proposer des solutions modernes et efficaces, notamment dans la transformation digitale.",
-                        },
-                        {
-                          title: "Engagement",
-                          desc: "Accompagner nos clients de manière End-to-End jusqu'à la pleine réalisation de leurs projets.",
-                        },
-                      ].map((valeur, idx) => (
-                        <FlipCard
-                          key={idx}
-                          title={valeur.title}
-                          desc={valeur.desc}
-                        />
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </div>
-              </div>
-            </FadeInSection>
+        {/* Icône Vision */}
+        <div className="w-10 h-10 ml-3 relative">
+          <Image
+            src="/lottie-animations/Eye blinking.gif"
+            alt="Icône Vision"
+            fill
+            unoptimized
+          />
+        </div>
+      </h2>
+
+      <p className="text-lg text-gray-700">
+        Notre vision est de devenir le partenaire de référence pour
+        les entreprises et investisseurs, contribuant activement à un
+        tissu économique marocain plus compétitif, innovant et durable.
+      </p>
+    </div>
+
+    {/* SECTION VALEURS (PLACÉE EN BAS DE VISION) */}
+    <div className="animate-slideInFromRight">
+
+      {/* Titre Valeurs + texte horizontal */}
+<div className="flex flex-col items-center mb-6">
+  <h2 className="text-4xl font-bold text-[#E9550C] text-center mb-2">
+    Nos Valeurs
+  </h2>
+
+  <p className="text-gray-700 text-lg text-center">
+    Notre action est guidée par quatre piliers fondamentaux
+  </p>
+</div>
+
+      {/* Cartes des valeurs (4 cartes en grille) */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        {[
+          {
+            title: "Excellence",
+            desc: "Garantir des prestations de qualité, adaptées et mesurables.",
+          },
+          {
+            title: "Proximité",
+            desc: "Comprendre les besoins réels de chaque client et instaurer une relation de confiance durable.",
+          },
+          {
+            title: "Innovation",
+            desc: "Proposer des solutions modernes et efficaces, notamment dans la transformation digitale.",
+          },
+          {
+            title: "Engagement",
+            desc: "Accompagner nos clients de manière End-to-End jusqu'à la pleine réalisation de leurs projets.",
+          },
+        ].map((valeur, idx) => (
+          <FlipCard
+            key={idx}
+            title={valeur.title}
+            desc={valeur.desc}
+          />
+        ))}
+      </div>
+
+    </div>
+  </div>
+</FadeInSection>
 
             {/* Pourquoi AlphaBonus */}
             <FadeInSection>

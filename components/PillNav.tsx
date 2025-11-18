@@ -105,14 +105,14 @@ export default function PillNav({
   }
 
   return (
-    <nav className={`flex items-center gap-4 ${className}`}>
+    <nav className={`flex items-center justify-center gap-4 ${className}`}>
       {logo && (
-        <div className="flex-shrink-0">
+        <div className="flex-shrink-0 flex items-center gap-3">
           <Image src={logo} alt={logoAlt} width={100} height={100} className="object-contain" />
         </div>
       )}
 
-      <ul className="flex gap-4 relative items-center">
+      <ul className="flex gap-4 relative items-center justify-center">
         {items.map((item) => {
           const isActive = active === item.href;
           return (
