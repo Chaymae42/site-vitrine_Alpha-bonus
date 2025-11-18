@@ -31,12 +31,17 @@ const Navigation = () => {
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* PillNav Component */}
-        <div className="hidden md:block">
+        <div className="hidden md:block relative w-full">
+          {/* logo à gauche (géré ici, pas dans PillNav) */}
+          <div className="absolute left-6 top-1/2 -translate-y-1/2 z-40">
+            <img src="/logo.webp" alt="logo" className="w-24 h-auto" />
+          </div>
+           {/* PillNav sans logo (PillNav doit centrer ses items via absolute centering) */}
+          <div className="w-full"></div>
           <PillNav
-            logo="/logo.webp"
             items={[
-              { label: "Home", href: "#accueil" },
-              { label: "About", href: "#about" },
+              { label: "Acceuil", href: "#accueil" },
+              { label: "À propos de nous", href: "#about" },
               { label: "Services", href: "#services" },
               { label: "Alpha Bonus Lab", href: "#abl" },
               { label: "Blog", href: "#blog" },

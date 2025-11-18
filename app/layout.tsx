@@ -1,7 +1,6 @@
 import type React from "react";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 // Configuration des fonts
@@ -25,8 +24,6 @@ export default function RootLayout({
       <body className={`font-sans antialiased m-0 p-0`}>
         {/* Les pages (children) se rendront ici */}
         {children}
-        {/* Analytics Vercel */}
-        <Analytics />
       </body>
     </html>
   );

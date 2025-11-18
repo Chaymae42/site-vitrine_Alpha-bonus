@@ -7,7 +7,7 @@ export default function Services() {
   const services = [
     {
       id: 1,
-      title: "Direction d'investissement & Subventions",
+      title: " Direction d’investissement & Accompagnement aux subventions étatiques",
       description:
         "Accompagnement pour l'obtention des primes et subventions étatiques",
       icon: "📊",
@@ -15,21 +15,21 @@ export default function Services() {
     },
     {
       id: 2,
-      title: "Transformation Digitale",
+      title: " Transformation digitale & Restructuration",
       description: "Digitalisation et restructuration des processus",
       icon: "💻",
       link: "/services/digital",
     },
     {
       id: 3,
-      title: "Formation & Développement",
+      title: "Pôle Formation : Développement des Talents & Renforcement des Compétences",
       description: "Développement des talents et renforcement des compétences",
       icon: "📚",
       link: "/services/training",
     },
     {
       id: 4,
-      title: "Recrutement Stratégique",
+      title: " Pôle Recrutement : Acquisition de Talents Stratégiques",
       description: "Acquisition de talents stratégiques pour votre entreprise",
       icon: "👥",
       link: "/services/recruitment",
@@ -70,9 +70,9 @@ export default function Services() {
             >
               <motion.h1
                 variants={item} // Ici, utilisez item pour la variante de h1
-                className="text-5xl font-bold text-blue-600 mb-6 animate-fadeInUp"
+                className="text-5xl font-bold text-[#E9550C] mb-6 animate-fadeInUp"
               >
-                __Nos Services__
+                Nos Services
               </motion.h1>
 
               <motion.p variants={item} className="text-xl text-gray-600">
@@ -85,16 +85,16 @@ export default function Services() {
               initial="hidden"
               whileInView="show"
               viewport={{ once: true, amount: 0.2 }}
-              className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+              className="grid grid-cols-1 md:grid-cols-2 gap-8"
             >
               {services.map((service) => (
-                <motion.div key={service.id} variants={item}>
+                <motion.div key={service.id} variants={item} className="h-full">
                   <Link href={service.link} passHref legacyBehavior>
                     <motion.a
                       whileHover={{ scale: 1.03 }}
                       whileTap={{ scale: 0.98 }}
                       transition={{ type: "spring", stiffness: 300, damping: 20 }}
-                      className="block bg-white border-2 border-blue-200 rounded-lg p-8 hover:shadow-lg hover:border-orange-500 transition-all cursor-pointer transform"
+                      className="block h-full bg-white border-2 border-blue-200 rounded-lg p-8 hover:shadow-lg hover:border-orange-500 transition-all cursor-pointer transform"
                     >
                       <div className="text-5xl mb-4">{service.icon}</div>
                       <h3 className="text-2xl font-bold mb-3" style={{ color: "#4E6182" }}>
