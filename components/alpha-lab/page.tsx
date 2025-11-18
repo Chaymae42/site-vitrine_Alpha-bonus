@@ -6,15 +6,12 @@ import Link from "next/link";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import ABLFormModal from "./abl-form-modal";
-
-
+import ABLFormModal from "../abl-form-modal";
 
 export interface ABLFormModalProps {
   open: boolean;
   onClose: () => void;
 }
-
 
 export default function AlphaLab() {
   const [index, setIndex] = useState(0);

@@ -1,13 +1,13 @@
-"use client"
+"use client";
 
-import type React from "react"
+import type React from "react";
 
-import { useState } from "react"
-import Modal from "../modal"
+import { useState } from "react";
+import Modal from "./modal";
 
 interface ABLFormModalProps {
-  Open: boolean
-  onClose: () => void
+  Open: boolean;
+  onClose: () => void;
 }
 
 const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
@@ -36,56 +36,68 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
     confirmInfo: false,
     acceptContact: false,
     acceptPrivacy: false,
-  })
+  });
 
-  const [submitted, setSubmitted] = useState(false)
+  const [submitted, setSubmitted] = useState(false);
 
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
-    const { name, value, type } = e.target
+  const handleInputChange = (
+    e: React.ChangeEvent<
+      HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+    >
+  ) => {
+    const { name, value, type } = e.target;
     setFormData((prev) => ({
       ...prev,
-      [name]: type === "checkbox" ? (e.target as HTMLInputElement).checked : value,
-    }))
-  }
+      [name]:
+        type === "checkbox" ? (e.target as HTMLInputElement).checked : value,
+    }));
+  };
 
   const handleCheckboxChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const { name, checked } = e.target
+    const { name, checked } = e.target;
     if (name === "supportNeeds") {
-      const value = e.currentTarget.value
+      const value = e.currentTarget.value;
       setFormData((prev) => ({
         ...prev,
-        supportNeeds: checked ? [...prev.supportNeeds, value] : prev.supportNeeds.filter((item) => item !== value),
-      }))
+        supportNeeds: checked
+          ? [...prev.supportNeeds, value]
+          : prev.supportNeeds.filter((item) => item !== value),
+      }));
     } else {
       setFormData((prev) => ({
         ...prev,
         [name]: checked,
-      }))
+      }));
     }
-  }
+  };
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData((prev) => ({
       ...prev,
       document: e.target.files?.[0] || null,
-    }))
-  }
+    }));
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
+    e.preventDefault();
 
     // Validation
-    if (!formData.fullName || !formData.email || !formData.projectName || !formData.confirmInfo) {
-      alert("Veuillez remplir tous les champs obligatoires")
-      return
+    if (
+      !formData.fullName ||
+      !formData.email ||
+      !formData.projectName ||
+      !formData.confirmInfo
+    ) {
+      alert("Veuillez remplir tous les champs obligatoires");
+      return;
     }
 
-    console.log("Form submitted:", formData)
-    setSubmitted(true)
+    console.log("Form submitted:", formData);
+    setSubmitted(true);
 
     // Reset after 3 seconds
     setTimeout(() => {
-      setSubmitted(false)
+      setSubmitted(false);
       setFormData({
         fullName: "",
         email: "",
@@ -105,22 +117,26 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
         confirmInfo: false,
         acceptContact: false,
         acceptPrivacy: false,
-      })
-      onClose()
-    }, 3000)
-  }
+      });
+      onClose();
+    }, 3000);
+  };
 
   return (
     <Modal isOpen={Open} onClose={onClose} title="Rejoindre ALPHABONUS LAB">
-      Rejoignez ALPHABONUS LAB, l’incubateur et accélérateur d’entreprises innovantes.
-      Que vous ayez une idée, un prototype ou déjà une entreprise, nous vous accompagnons dans le
-      développement, l’accélération et la mise en réseau au sein de nos pôles économiques.
+      Rejoignez ALPHABONUS LAB, l’incubateur et accélérateur d’entreprises
+      innovantes. Que vous ayez une idée, un prototype ou déjà une entreprise,
+      nous vous accompagnons dans le développement, l’accélération et la mise en
+      réseau au sein de nos pôles économiques.
       {submitted ? (
         <div className="text-center py-12">
           <div className="text-5xl mb-4">✓</div>
-          <h3 className="text-2xl font-bold text-gray-900 mb-2">Merci pour votre inscription!</h3>
+          <h3 className="text-2xl font-bold text-gray-900 mb-2">
+            Merci pour votre inscription!
+          </h3>
           <p className="text-gray-600">
-            L&apos;équipe d&apos;ALPHABONUS LAB vous contactera prochainement pour un premier échange.
+            L&apos;équipe d&apos;ALPHABONUS LAB vous contactera prochainement
+            pour un premier échange.
           </p>
           <p className="text-gray-600 mt-4 font-semibold text-orange-500">
             Ensemble, transformons vos idées en réussite
@@ -130,10 +146,14 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
         <form onSubmit={handleSubmit} className="space-y-8">
           {/* Section 1 - Personal Info */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-4 pb-2 border-b-2 border-orange-500">Vos coordonnées</h3>
+            <h3 className="text-lg font-bold text-gray-900 mb-4 pb-2 border-b-2 border-orange-500">
+              Vos coordonnées
+            </h3>
             <div className="grid md:grid-cols-2 gap-4">
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Nom et prénom *</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Nom et prénom *
+                </label>
                 <input
                   type="text"
                   name="fullName"
@@ -144,7 +164,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                 />
               </div>
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Email *</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Email *
+                </label>
                 <input
                   type="email"
                   name="email"
@@ -155,7 +177,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                 />
               </div>
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Téléphone</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Téléphone
+                </label>
                 <input
                   type="tel"
                   name="phone"
@@ -165,7 +189,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                 />
               </div>
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Ville / Pays</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Ville / Pays
+                </label>
                 <input
                   type="text"
                   name="city"
@@ -184,7 +210,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
             </h3>
             <div className="grid md:grid-cols-2 gap-4 mb-4">
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Nom du projet / entreprise *</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Nom du projet / entreprise *
+                </label>
                 <input
                   type="text"
                   name="projectName"
@@ -195,7 +223,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                 />
               </div>
               <div>
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Statut du projet</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Statut du projet
+                </label>
                 <select
                   name="projectStatus"
                   value={formData.projectStatus}
@@ -206,12 +236,16 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                   <option value="idea">Idée de projet</option>
                   <option value="prototype">Prototype / MVP</option>
                   <option value="launching">En phase de lancement</option>
-                  <option value="registered">Entreprise déjà enregistrée</option>
+                  <option value="registered">
+                    Entreprise déjà enregistrée
+                  </option>
                 </select>
               </div>
             </div>
             <div className="mb-4">
-              <label className="block text-sm font-semibold text-gray-700 mb-2">Secteur d&apos;activité</label>
+              <label className="block text-sm font-semibold text-gray-700 mb-2">
+                Secteur d&apos;activité
+              </label>
               <input
                 type="text"
                 name="sector"
@@ -222,7 +256,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
               />
             </div>
             <div className="mb-4">
-              <label className="block text-sm font-semibold text-gray-700 mb-2">Brève description du projet</label>
+              <label className="block text-sm font-semibold text-gray-700 mb-2">
+                Brève description du projet
+              </label>
               <textarea
                 name="projectDescription"
                 value={formData.projectDescription}
@@ -247,20 +283,34 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
 
           {/* Section 3 - Support Needs */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-4 pb-2 border-b-2 border-orange-500">Vos besoins</h3>
+            <h3 className="text-lg font-bold text-gray-900 mb-4 pb-2 border-b-2 border-orange-500">
+              Vos besoins
+            </h3>
             <label className="block text-sm font-semibold text-gray-700 mb-4">
               Quels types d&apos;accompagnement recherchez-vous?
             </label>
             <div className="space-y-3">
               {[
-                { value: "creation", label: "Accompagnement à la création d'entreprise" },
-                { value: "acceleration", label: "Accélération / levée de fonds" },
+                {
+                  value: "creation",
+                  label: "Accompagnement à la création d'entreprise",
+                },
+                {
+                  value: "acceleration",
+                  label: "Accélération / levée de fonds",
+                },
                 { value: "domiciliation", label: "Domiciliation d'entreprise" },
                 { value: "networking", label: "Mise en réseau / partenariats" },
                 { value: "training", label: "Formations et mentorat" },
-                { value: "pole", label: "Intégration à un pôle économique spécifique" },
+                {
+                  value: "pole",
+                  label: "Intégration à un pôle économique spécifique",
+                },
               ].map((option) => (
-                <label key={option.value} className="flex items-center gap-3 cursor-pointer">
+                <label
+                  key={option.value}
+                  className="flex items-center gap-3 cursor-pointer"
+                >
                   <input
                     type="checkbox"
                     name="supportNeeds"
@@ -275,7 +325,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
             </div>
             {formData.supportNeeds.includes("pole") && (
               <div className="mt-4">
-                <label className="block text-sm font-semibold text-gray-700 mb-2">Précisez le pôle économique</label>
+                <label className="block text-sm font-semibold text-gray-700 mb-2">
+                  Précisez le pôle économique
+                </label>
                 <input
                   type="text"
                   name="economicPole"
@@ -316,7 +368,10 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                   { value: "website", label: "Site web" },
                   { value: "other", label: "Autre" },
                 ].map((option) => (
-                  <label key={option.value} className="flex items-center gap-3 cursor-pointer">
+                  <label
+                    key={option.value}
+                    className="flex items-center gap-3 cursor-pointer"
+                  >
                     <input
                       type="radio"
                       name="source"
@@ -350,7 +405,8 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
               Ajoutez vos documents si disponibles
             </h3>
             <label className="block text-sm font-semibold text-gray-700 mb-2">
-              Souhaitez-vous partager un document de présentation, pitch deck ou business plan ?
+              Souhaitez-vous partager un document de présentation, pitch deck ou
+              business plan ?
             </label>
             <input
               type="file"
@@ -359,16 +415,20 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
               accept=".pdf,.ppt,.pptx,.doc,.docx"
               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
             />
-            <p className="text-xs text-gray-500 mt-2">Formats autorisés: PDF, PPT, DOC (max 10 Mo)</p>
+            <p className="text-xs text-gray-500 mt-2">
+              Formats autorisés: PDF, PPT, DOC (max 10 Mo)
+            </p>
           </div>
 
           {/* Section 6 - Consent */}
           <div>
-            <h3 className="text-lg font-bold text-gray-900 mb-4 pb-2 border-b-2 border-orange-500">Validation de votre candidature</h3>
+            <h3 className="text-lg font-bold text-gray-900 mb-4 pb-2 border-b-2 border-orange-500">
+              Validation de votre candidature
+            </h3>
             <div className="space-y-3">
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-              Engagement et consentement *
-            </label>
+                Engagement et consentement *
+              </label>
               <label className="flex items-start gap-3 cursor-pointer">
                 <input
                   type="checkbox"
@@ -378,7 +438,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                   className="w-4 h-4 mt-1 cursor-pointer"
                   required
                 />
-                <span className="text-gray-700">Je confirme que les informations fournies sont exactes </span>
+                <span className="text-gray-700">
+                  Je confirme que les informations fournies sont exactes{" "}
+                </span>
               </label>
               <label className="flex items-start gap-3 cursor-pointer">
                 <input
@@ -388,7 +450,10 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                   onChange={handleCheckboxChange}
                   className="w-4 h-4 mt-1 cursor-pointer"
                 />
-                <span className="text-gray-700">J&apos;accepte d&apos;être contacté(e) par l&apos;équipe d&apos;ALPHABONUS LAB</span>
+                <span className="text-gray-700">
+                  J&apos;accepte d&apos;être contacté(e) par l&apos;équipe
+                  d&apos;ALPHABONUS LAB
+                </span>
               </label>
               <label className="flex items-start gap-3 cursor-pointer">
                 <input
@@ -398,7 +463,9 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
                   onChange={handleCheckboxChange}
                   className="w-4 h-4 mt-1 cursor-pointer"
                 />
-                <span className="text-gray-700">J&apos;accepte la politique de confidentialité</span>
+                <span className="text-gray-700">
+                  J&apos;accepte la politique de confidentialité
+                </span>
               </label>
             </div>
           </div>
@@ -414,7 +481,7 @@ const ABLFormModal = ({ Open, onClose }: ABLFormModalProps) => {
         </form>
       )}
     </Modal>
-  )
-}
+  );
+};
 
-export default ABLFormModal
+export default ABLFormModal;
