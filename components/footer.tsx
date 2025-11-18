@@ -18,7 +18,7 @@ return (
                 />
             </div>
             <p className="text-gray-400 text-sm">
-            Votre partenaire de confiance pour l investissement et la croissance au Maroc
+            Votre partenaire de confiance pour l&apos;investissement et la croissance au Maroc
             </p>
         </div>
 
@@ -26,32 +26,30 @@ return (
         <div>
             <h4 className="font-semibold mb-4">Navigation</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-            <li>
-                <Link href="/" className="hover:text-orange-500 transition-colors">
-                Accueil
-                </Link>
-            </li>
-            <li>
-                <Link href="/about" className="hover:text-orange-500 transition-colors">
-                À propos
-                </Link>
-            </li>
-            <li>
-                <Link href="/services" className="hover:text-orange-500 transition-colors">
-                Services
-                </Link>
-            </li>
-            <li>
-                <Link href="/alpha-lab" className="hover:text-orange-500 transition-colors">
-                Alpha Lab
-                </Link>
-            </li>
-
-            <li>
-                <Link href="/contact" className="hover:text-orange-500 transition-colors">
-                Contact
-                </Link>
-            </li>
+                {[
+                ["accueil", "Accueil"],
+                ["about", "À propos"],
+                ["services", "Services"],
+                ["abl", "Alpha Lab"],
+                ["contact", "Contact"],
+                ].map(([id, label]) => (
+                <li key={id}>
+                    <button
+                    type="button"
+                    onClick={() => {
+                        const el = document.getElementById(id);
+                        if (el) {
+                        el.scrollIntoView({ behavior: "smooth", block: "start" });
+                        } else {
+                        // window.location.href = `/` + id; // <-- décommenter si tu as une page dédiée
+                        }
+                    }}
+                    className="hover:text-orange-500 transition-colors"
+                    >
+                    {label}
+                    </button>
+                </li>
+                ))}
             </ul>
         </div>
 
