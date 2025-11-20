@@ -182,7 +182,7 @@ function FlipCard({ title, desc, icon, }: { title: string; desc: string;  icon: 
 
         {/* Back */}
         <div className="flip-back bg-white border rounded-lg p-4 shadow-md flex items-center justify-center">
-          <p className="text-gray-700 text-sm">{desc}</p>
+          <p className="text-gray-700 text-base text-center leading-snug">{desc}</p>
         </div>
       </div>
 
