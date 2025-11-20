@@ -58,7 +58,7 @@ const Navigation = () => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        shouldBeSolid ? "bg-[#4E6182] shadow-md" : "bg-transparent"
+        shouldBeSolid ? "bg-[#334C7D] shadow-md" : "bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
