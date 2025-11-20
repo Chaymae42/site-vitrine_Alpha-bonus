@@ -3,7 +3,9 @@
 import { useState } from "react";
 import { FadeInSection } from "../fade-in-section";
 import Image from "next/image";
-import Lottie from "lottie-react";
+import { FiStar, FiUsers, FiCpu, FiCheckCircle } from "react-icons/fi";
+
+
 
 
 export default function About() {
@@ -67,16 +69,6 @@ export default function About() {
 
       <h2 className="text-4xl font-bold text-[#E9550C] mb-4 flex items-center justify-center gap-x-4">
         Notre Vision
-
-        {/* Icône Vision */}
-        <div className="w-10 h-10 ml-3 relative">
-          <Image
-            src="/lottie-animations/Eye blinking.gif"
-            alt="Icône Vision"
-            fill
-            unoptimized
-          />
-        </div>
       </h2>
 
       <p className="text-lg text-gray-700">
@@ -106,24 +98,29 @@ export default function About() {
           {
             title: "Excellence",
             desc: "Garantir des prestations de qualité, adaptées et mesurables.",
+            icon: <FiStar size={50} className="text-[#E9550C]" />,
           },
           {
             title: "Proximité",
             desc: "Comprendre les besoins réels de chaque client et instaurer une relation de confiance durable.",
+            icon: <FiUsers size={50} className="text-[#E9550C]" />,
           },
           {
             title: "Innovation",
             desc: "Proposer des solutions modernes et efficaces, notamment dans la transformation digitale.",
+            icon: <FiCpu size={50} className="text-[#E9550C]" />,
           },
           {
             title: "Engagement",
             desc: "Accompagner nos clients de manière End-to-End jusqu'à la pleine réalisation de leurs projets.",
+            icon: <FiCheckCircle size={50} className="text-[#E9550C]" />,
           },
         ].map((valeur, idx) => (
           <FlipCard
             key={idx}
             title={valeur.title}
             desc={valeur.desc}
+            icon={valeur.icon}
           />
         ))}
       </div>
@@ -160,7 +157,7 @@ export default function About() {
   );
 }
 
-function FlipCard({ title, desc }: { title: string; desc: string }) {
+function FlipCard({ title, desc, icon, }: { title: string; desc: string;  icon: React.ReactNode;}) {
   const [flipped, setFlipped] = useState(false);
 
   return (
@@ -176,7 +173,10 @@ function FlipCard({ title, desc }: { title: string; desc: string }) {
     >
       <div className={`flip-inner ${flipped ? "flipped" : ""}`}>
         {/* Front */}
-        <div className="flip-front bg-blue-50 border-l-4 border-orange-500 rounded-lg p-5 flex items-center justify-center">
+        <div className="flip-front bg-blue-50 border-l-4 border-orange-500 rounded-lg p-5 flex items-center justify-center gap-4">
+          <div className="text-[#E9550C]">
+            {icon}
+          </div>
           <h4 className="text-lg font-semibold text-blue-700">{title}</h4>
         </div>
 

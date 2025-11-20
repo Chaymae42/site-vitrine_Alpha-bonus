@@ -17,15 +17,15 @@ return (
             className="h-10 md:h-12"
                 />
             </div>
-            <p className="text-gray-400 text-sm">
+            <p className="text-white text-sm">
             Votre partenaire de confiance pour l&apos;investissement et la croissance au Maroc
             </p>
         </div>
 
           {/* Navigation Links */}
         <div>
-            <h4 className="font-semibold mb-4">Navigation</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
+            <h4 className="font-semibold mb-4 text-orange-500">Navigation</h4>
+            <ul className="space-y-2 text-sm text-white">
                 {[
                 ["accueil", "Accueil"],
                 ["about", "À propos"],
@@ -55,8 +55,8 @@ return (
 
           {/* Services Links */}
         <div>
-            <h4 className="font-semibold mb-4">Services</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
+            <h4 className="font-semibold mb-4 text-orange-500">Services</h4>
+            <ul className="space-y-2 text-sm text-white">
             <li>
                 <Link href="/services/investment" className="hover:text-orange-500 transition-colors">
                 Investissement
@@ -82,8 +82,8 @@ return (
 
           {/* Contact Information */}
         <div>
-            <h4 className="font-semibold mb-4">Contact</h4>
-            <ul className="space-y-2 text-sm text-gray-400">
+            <h4 className="font-semibold mb-4 text-orange-500">Contact</h4>
+            <ul className="space-y-2 text-sm text-white">
             <li>
                 Email:{" "}
                 <a href="mailto:contact@abonus.ma" className="text-orange-500 hover:underline">
@@ -102,7 +102,7 @@ return (
         </div>
 
         {/* Footer Bottom */}
-        <div className="border-t border-gray-700 pt-8 text-center text-gray-400 text-sm">
+        <div className="border-t border-gray-700 pt-8 text-center text-white text-sm">
         <p>&copy; 2025 AlphaBonus. Tous droits réservés.</p>
         </div>
     </div>

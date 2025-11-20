@@ -99,10 +99,7 @@ export default function PillNav({
     };
   }, [items]);
 
-  // Ne pas afficher la navbar sur les pages /services
-  if (pathname?.startsWith("/services")) {
-    return null;
-  }
+  
 
   return (
     <nav className={`flex items-center justify-center gap-4 ${className}`}>
