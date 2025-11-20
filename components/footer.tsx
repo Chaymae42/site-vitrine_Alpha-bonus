@@ -5,7 +5,7 @@ import Contact from './contact/page';
 
 export default function Footer() {
 return (
-    <footer className="w-full text-white py-12" style={{ backgroundColor: "#4E6182" }}>
+    <footer className="w-full text-white py-12" style={{ backgroundColor: "#334C7D" }}>
     <div className="max-w-6xl mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Logo & Description */}
