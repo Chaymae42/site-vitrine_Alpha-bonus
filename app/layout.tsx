@@ -17,14 +17,17 @@ export const metadata: Metadata = {
     "Accompagner et développer vos projets au Maroc. Direction d'investissement, transformation digitale, formation et recrutement stratégique.",
 };
 
-export default async function LocaleLayout({
-  children,
-  params: { locale },
-}: {
+// Definition du type des Props pour Next.js 15+
+type Props = {
   children: React.ReactNode;
-  params: { locale: string };
-}) {
-  // Récupérer les traductions pour les envoyer au client
+  params: Promise<{ locale: string }>; // params est une Promise
+};
+
+export default async function LocaleLayout({ children, params }: Props) {
+  // 1. On attend que les paramètres soient chargés
+  const { locale } = await params;
+
+  // 2. Récupérer les traductions
   const messages = await getMessages();
 
   return (
