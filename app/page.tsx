@@ -1,12 +1,12 @@
-"use client"
-import Navigation from "@/components/navigation"
-import Hero from "@/components/hero/page"
-import About from "@/components/about/page"
-import Services from "@/components/service/page"
-import ABLSection from "@/components/alpha-lab/page"
+"use client";
+import Navigation from "@/components/navigation";
+import Hero from "@/app/hero/page";
+import About from "@/app/about/page";
+import Services from "@/app/service/page";
+import ABLSection from "@/app/alpha-lab/page";
 //import Blog from "@/components/Blob/page"
-import Contact from "@/components/contact/page"
-import Footer from "@/components/footer"
+import Contact from "@/app/contact/page";
+import Footer from "@/app/footer";
 
 export default function Home() {
   return (
@@ -16,9 +16,9 @@ export default function Home() {
       <About />
       <Services />
       <ABLSection />
-     {/*<Blog />*/}
+      {/*<Blog />*/}
       <Contact />
       <Footer />
     </main>
-  )
+  );
 }

@@ -1,71 +1,64 @@
-"use client"
+"use client";
 
-import Navigation from "@/components/navigation"
-import Footer from "@/components/footer"
+import Navigation from "@/components/navigation";
+import Footer from "@/app/footer";
 import { useRouter } from "next/navigation";
 import { usePathname } from "next/navigation";
+import { useTranslations, useLocale } from "next-intl";
 
-
-
-
-export default function Navbar() {
+export default function TransformationPage() {
   const pathname = usePathname() || "";
   const isServicesPage = pathname.startsWith("/services");
+  const t = useTranslations("DigitalTransformation"); // Hook pour les traductions
+  const locale = useLocale(); // Pour détecter la langue (fr, en, ar)
   const router = useRouter();
+
+  // Vérifie si la langue est l'arabe pour ajuster la direction (RTL)
+  const isRTL = locale === "ar";
+  const dir = isRTL ? "rtl" : "ltr";
+
+  // Liste des clés définies dans le JSON
+  const serviceKeys = [
+    "process",
+    "erp",
+    "structuring",
+    "collaboration",
+    "automation",
+    "dataDriven",
+    "changeMgmt",
+  ];
+
   return (
-    <main className="w-full">
+    <main className="w-full" dir={dir}>
       <Navigation />
 
-      <section className="min-h-screen py-20 px-4 md:px-8">
+      <section className="min-h-screen py-20 px-4 md:px-8 text-start">
         <div className="max-w-4xl mx-auto">
           {/* Bouton Retour simple */}
-      <button
-      onClick={() => router.back()}
-      className="mb-6 text-orange-600 font-semibold"
-    >
-      ← Retour
-    </button>
+          <button
+            onClick={() => router.back()}
+            className={`mb-6 text-orange-600 font-semibold flex items-center gap-2 ${
+              isRTL ? "flex-row-reverse" : ""
+            }`}
+          >
+            {t("backButton")}
+          </button>
           <h1 className="text-5xl font-bold text-blue-600 mb-8 animate-fadeInUp ">
-            Transformation Digitale & Restructuration
+            {t("pageTitle")}
           </h1>
 
           <div className="space-y-8">
-            {[
-              {
-                title: "Digitalisation des Processus",
-                desc: "Gain en efficacité et réduction de la charge administrative à travers des solutions numériques modernes",
-              },
-              {
-                title: "Déploiement d'un ERP Intégré",
-                desc: "Unification de la gestion des activités (comptabilité, achats, RH, production, CRM) et amélioration de la traçabilité des données",
-              },
-              {
-                title: "Structuration des Processus",
-                desc: "Structuration et formalisation des processus métiers, avec une cartographie claire et des procédures standardisées",
-              },
-              {
-                title: "Mise en Place d'Outils Collaboratifs",
-                desc: "ERP, plateformes de gestion de projets, intranet, suites bureautiques connectées pour une meilleure collaboration",
-              },
-              {
-                title: "Automatisation des Tâches",
-                desc: "Réduction des tâches répétitives grâce aux solutions digitales et à l'ERP ",
-              },
-              {
-                title: "Pilotage par la Donnée",
-                desc: "Tableaux de bord, reporting automatisé, indicateurs de performance (KPI) accessibles en temps réel",
-              },
-              {
-                title: "Accompagnement au Changement",
-                desc: "Formations, communication interne et développement d'une culture numérique partagée dans votre organisation",
-              },
-            ].map((item, idx) => (
+            {serviceKeys.map((key) => (
               <div
-                key={idx}
-                className="bg-white border-l-4 border-orange-500 p-6 rounded-lg hover:shadow-lg transition-shadow animate-slideInFromLeft"
+                key={key}
+                className={`bg-white p-6 rounded-lg hover:shadow-lg transition-shadow animate-slideInFromLeft 
+                  ${isRTL ? "border-r-4 border-orange-500" : "border-l-4 border-orange-500"}
+                `}
               >
-                <h3 className="text-xl font-bold text-blue-600 mb-3">{item.title}</h3>
-                <p className="text-gray-700 leading-relaxed">{item.desc}</p>
+                <h3 className="text-xl font-bold text-blue-600 mb-3">
+                  {t(`items.${key}.title`)}
+                </h3>
+                <p className="text-gray-700 leading-relaxed">{t(`items.${key}.desc`)}</p>
               </div>
             ))}
           </div>
@@ -74,6 +67,5 @@ export default function Navbar() {
 
       <Footer />
     </main>
-  )
+  );
 }
-

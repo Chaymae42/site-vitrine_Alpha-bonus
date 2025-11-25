@@ -2,11 +2,18 @@
 
 import { motion, Variants } from "framer-motion";
 import Link from "next/link";
+import { useTranslations, useLocale } from 'next-intl';
+
 
 export default function Services() {
+  const t = useTranslations('ServicesPage');
+  const locale = useLocale();
+    const isRTL = locale === "ar";
+    const dir = isRTL ? "rtl" : "ltr";
+
   const services = [
     {
-      id: 1,
+      id: "investment",
       title: " Direction d’investissement & Accompagnement aux subventions étatiques",
       description:
         "Accompagnement pour l'obtention des primes et subventions étatiques",
@@ -14,21 +21,21 @@ export default function Services() {
       link: "/services/investment",
     },
     {
-      id: 2,
+      id:"digital",
       title: " Transformation digitale & Restructuration",
       description: "Digitalisation et restructuration des processus",
       icon: "💻",
       link: "/services/digital",
     },
     {
-      id: 3,
+      id:"training",
       title: "Pôle Formation : Développement des Talents & Renforcement des Compétences",
       description: "Développement des talents et renforcement des compétences",
       icon: "📚",
       link: "/services/training",
     },
     {
-      id: 4,
+      id:"recruitment",
       title: " Pôle Recrutement : Acquisition de Talents Stratégiques",
       description: "Acquisition de talents stratégiques pour votre entreprise",
       icon: "👥",
@@ -57,9 +64,9 @@ export default function Services() {
   };
 
   return (
-    <section id="services">
+    <section id="services" dir={dir}>
       <main className="w-full">
-        <section className="min-h-screen py-20 px-4 md:px-8">
+        <section className="min-h-screen py-20 px-4 md:px-8 text-start">
           <div className="max-w-6xl mx-auto">
             <motion.div
               initial="hidden"
@@ -72,11 +79,11 @@ export default function Services() {
                 variants={item} // Ici, utilisez item pour la variante de h1
                 className="text-5xl font-bold text-[#E9550C] mb-6 animate-fadeInUp"
               >
-                Nos Services
+                {t('title')}
               </motion.h1>
 
               <motion.p variants={item} className="text-xl text-gray-600">
-                Découvrez nos solutions complètes et intégrées pour votre succès
+                {t('subtitle')}
               </motion.p>
             </motion.div>
 
@@ -89,8 +96,8 @@ export default function Services() {
             >
               {services.map((service) => (
                 <motion.div key={service.id} variants={item} className="h-full">
-                  <Link href={service.link} passHref legacyBehavior>
-                    <motion.a
+                  <Link href={service.link} className="block h-full">
+                    <motion.div
                       whileHover={{ scale: 1.03 }}
                       whileTap={{ scale: 0.98 }}
                       transition={{ type: "spring", stiffness: 300, damping: 20 }}
@@ -98,15 +105,15 @@ export default function Services() {
                     >
                       <div className="text-5xl mb-4">{service.icon}</div>
                       <h3 className="text-2xl font-bold mb-3" style={{ color: "#4E6182" }}>
-                        {service.title}
+                        {t(`Items.${service.id}.title`)}
                       </h3>
                       <p className="text-gray-600 mb-4">
-                        {service.description}
+                        {t(`Items.${service.id}.desc`)}
                       </p>
                       <span className="text-orange-500 font-bold hover:text-orange-600">
-                        En savoir plus →
+                        {t('readMore')} →
                       </span>
-                    </motion.a>
+                    </motion.div>
                   </Link>
                 </motion.div>
               ))}

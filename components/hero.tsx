@@ -19,7 +19,10 @@ export default function Hero() {
   }, []);
 
   return (
-    <section id="accueil" className="w-full pt-32 pb-16 relative overflow-hidden">
+    <section
+      id="accueil"
+      className="w-full pt-32 pb-16 relative overflow-hidden"
+    >
       <div className="absolute inset-0 z-0">
         <img
           src="/bg-hero.jpg"
