@@ -1,0 +1,321 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "Alpha Bonus Lab": "Alpha Bonus Lab",
+    "Blog": "Blog",
+    "Contact": "Contact"
+  },
+  "AboutPage": {
+    "WhoWeAre": {
+      "title": "Qui Sommes-Nous ?",
+      "altImage": "Équipe AlphaBonus",
+      "p1": "AlphaBonus est un cabinet marocain spécialisé dans l'ingénierie et l'accompagnement global des entreprises et des investisseurs. Notre mission est de transformer vos ambitions en succès concrets sur le territoire marocain.",
+      "p2": "Nous offrons une expertise complète et intégrée, agissant comme un guichet unique pour la sécurisation de l'investissement, l'optimisation des subventions, la transformation digitale, le renforcement des talents et le recrutement stratégique.",
+      "p3": "Notre force réside dans notre approche personnalisée, notre connaissance approfondie de l'écosystème marocain (incitations, réglementations) et notre engagement à vous accompagner jusqu'à l'atteinte de vos objectifs concrets."
+    },
+    "Vision": {
+      "title": "Notre Vision",
+      "text": "Notre vision est de devenir le partenaire de référence pour les entreprises et investisseurs, contribuant activement à un tissu économique marocain plus compétitif, innovant et durable."
+    },
+    "Values": {
+      "title": "Nos Valeurs",
+      "subtitle": "Notre action est guidée par quatre piliers fondamentaux",
+      "items": {
+        "excellence": {
+          "title": "Excellence",
+          "desc": "Garantir des prestations de qualité, adaptées et mesurables."
+        },
+        "proximity": {
+          "title": "Proximité",
+          "desc": "Comprendre les besoins réels de chaque client et instaurer une relation de confiance durable."
+        },
+        "innovation": {
+          "title": "Innovation",
+          "desc": "Proposer des solutions modernes et efficaces, notamment dans la transformation digitale."
+        },
+        "engagement": {
+          "title": "Engagement",
+          "desc": "Accompagner nos clients de manière End-to-End jusqu'à la pleine réalisation de leurs projets."
+        }
+      }
+    },
+    "WhyUs": {
+      "title": "Pourquoi AlphaBonus ?",
+      "text": "Nous offrons une expertise unique combinant une connaissance approfondie du cadre réglementaire marocain (incitations à l'investissement) et un réseau établi auprès des organismes clés. Notre garantie : la confidentialité et la fiabilité dans le traitement de vos données stratégiques."
+    }
+  },
+
+  "AlphaLabPage": {
+    "Hero": {
+      "title": "Alpha Bonus Lab (ABL)",
+      "subtitle": "Incubateur & Accélérateur de Projets Innovants",
+      "question": "Tu as une idée, un prototype, ou tu es déjà en phase de lancement ?"
+    },
+    "Card": {
+      "title": "Alpha Bonus Lab t'accompagne dans toutes les étapes de ton développement !",
+      "description": "Nous t'offrons un accompagnement complet pour transformer tes ambitions en succès concrets."
+    },
+    "Offers": {
+      "customSupport": {
+        "title": "Un accompagnement sur mesure",
+        "desc": "Pour structurer ton projet et accélérer ta croissance"
+      },
+      "incubation": {
+        "title": "Un programme d'incubation et d'accélération",
+        "desc": "Adapté à ton secteur"
+      },
+      "domiciliation": {
+        "title": "Des services de domiciliation",
+        "desc": "Et de mise en réseau"
+      },
+      "community": {
+        "title": "Une communauté d'entrepreneurs",
+        "desc": "Issus de divers secteurs d'activité, qui partagent les mêmes ambitions"
+      }
+    },
+    "MainContent": {
+      "boxTitle": "Chez ALPHABONUS LAB, nous croyons en la force du collectif :",
+      "boxText": "Nos startups et entreprises collaborent au sein de pôles économiques dynamiques, favorisant les synergies, l'innovation et les opportunités d'affaires.",
+      "ctaText": "Rejoins une communauté ambitieuse et collaborative, et fais passer ton projet au niveau supérieur !",
+      "ctaButton": "Remplir le formulaire d'inscription"
+    }
+  },
+  "HeroSection": {
+    "title": "Accompagner et Développer Vos Projets au Maroc, de A à Z",
+    "subtitle": "Votre Partenaire de Confiance pour l'Investissement et la Croissance au Maroc",
+    "text": "Découvrez notre Accompagnement End-to-End des Investisseurs Marocains et Internationaux",
+    "cta": "DÉCOUVRIR NOS SERVICES"
+  },
+  "ContactPage": {
+    "title": "Diagnostic Gratuit",
+    "description": "Que vous ayez une question sur les primes étatiques, besoin d'un accompagnement complet pour votre implantation ou souhaitiez optimiser votre organisation interne, nos experts sont à votre écoute. Contactez-nous dès aujourd'hui pour un diagnostic personnalisé.",
+    "success": {
+      "title": "Merci !",
+      "message": "Nous vous contacterons prochainement pour discuter de votre projet."
+    },
+    "form": {
+      "firstName": "Prénom *",
+      "lastName": "Nom *",
+      "email": "Email *",
+      "phone": "Téléphone *",
+      "subject": "Sujet *",
+      "message": "Message *",
+      "submitBtn": "DEMANDER UN DIAGNOSTIC GRATUIT",
+      "placeholders": {
+        "firstName": "Ex. Jean",
+        "lastName": "Ex. Dupont",
+        "email": "exemple@gmail.com",
+        "phone": "Entrez votre numéro",
+        "subject": "Entrez le sujet ici...",
+        "message": "Entrez votre message ici..."
+      }
+    },
+    "info": {
+      "addressLines": {
+        "line1": "17, rue des orangers, RDC Bureau N° 03",
+        "line2": "Ain Sebaa, Casablanca"
+      },
+      "followUs": "Nous Suivre"
+    }
+  },
+  "ServicesPage": {
+    "title": "Nos Services",
+    "subtitle": "Découvrez nos solutions complètes et intégrées pour votre succès",
+    "readMore": "En savoir plus",
+    "Items": {
+      "investment": {
+        "title": "Direction d’investissement & Accompagnement aux subventions",
+        "desc": "Accompagnement pour l'obtention des primes et subventions étatiques"
+      },
+      "digital": {
+        "title": "Transformation digitale & Restructuration",
+        "desc": "Digitalisation et restructuration des processus"
+      },
+      "training": {
+        "title": "Pôle Formation : Développement des Talents",
+        "desc": "Développement des talents et renforcement des compétences"
+      },
+      "recruitment": {
+        "title": "Pôle Recrutement : Acquisition de Talents Stratégiques",
+        "desc": "Acquisition de talents stratégiques pour votre entreprise"
+      }
+    }
+  },
+  "Footer": {
+    "description": "Votre partenaire de confiance pour l'investissement et la croissance au Maroc",
+    "headers": {
+      "navigation": "Navigation",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "services": {
+      "investment": "Investissement",
+      "digital": "Digitale",
+      "training": "Formation",
+      "recruitment": "Recrutement"
+    },
+    "contactInfo": {
+      "emailLabel": "Email :",
+      "phoneLabel": "Tél :",
+      "country": "Maroc"
+    },
+    "copyright": "© 2025 AlphaBonus. Tous droits réservés."
+  },
+  "DigitalTransformation": {
+    "backButton": "← Retour",
+    "pageTitle": "Transformation Digitale & Restructuration",
+    "items": {
+      "process": {
+        "title": "Digitalisation des Processus",
+        "desc": "Gain en efficacité et réduction de la charge administrative à travers des solutions numériques modernes"
+      },
+      "erp": {
+        "title": "Déploiement d'un ERP Intégré",
+        "desc": "Unification de la gestion des activités (comptabilité, achats, RH, production, CRM) et amélioration de la traçabilité des données"
+      },
+      "structuring": {
+        "title": "Structuration des Processus",
+        "desc": "Structuration et formalisation des processus métiers, avec une cartographie claire et des procédures standardisées"
+      },
+      "collaboration": {
+        "title": "Mise en Place d'Outils Collaboratifs",
+        "desc": "ERP, plateformes de gestion de projets, intranet, suites bureautiques connectées pour une meilleure collaboration"
+      },
+      "automation": {
+        "title": "Automatisation des Tâches",
+        "desc": "Réduction des tâches répétitives grâce aux solutions digitales et à l'ERP"
+      },
+      "dataDriven": {
+        "title": "Pilotage par la Donnée",
+        "desc": "Tableaux de bord, reporting automatisé, indicateurs de performance (KPI) accessibles en temps réel"
+      },
+      "changeMgmt": {
+        "title": "Accompagnement au Changement",
+        "desc": "Formations, communication interne et développement d'une culture numérique partagée dans votre organisation"
+      }
+    }
+  },
+  "InvestmentServices": {
+    "backButton": "← Retour",
+    "pageTitle": "Direction d'Investissement & Accompagnement aux Subventions",
+    "section1": {
+      "title": "Accompagnement pour l'obtention des primes et subventions étatiques :",
+      "desc": "Maximisez le retour sur votre capital. Notre rôle est de sécuriser et d'optimiser les aides financières publiques disponibles au Maroc pour réduire significativement le coût de votre investissement.",
+      "boxTitle": "Nos prestations incluent :",
+      "items": {
+        "identification": "Identification des programmes adaptés pour l'obtention d'une prime allant jusqu'à 30% du programme d'investissement",
+        "assembly": "Montage complet du dossier d'investissement : Rapport d'investissement, Business plan détaillé et conforme aux attentes de chaque organisme, Dossier administratif & technique",
+        "followUp": "Suivi et coordination avec les organismes jusqu'au versement des primes",
+        "reporting": "Reporting régulier sur l'avancement du dossier"
+      }
+    },
+    "section2": {
+      "title": "Accompagnement End-to-End des Investisseurs Marocains et Internationaux :",
+      "desc": "Investissez au Maroc en toute sérénité. Que vous soyez un investisseur marocain ou étranger, AlphaBonus est votre partenaire unique pour réussir votre implantation et votre croissance au Maroc.",
+      "boxTitle": "Nous gérons l'intégralité du processus, de la première idée à la pleine opérationnalité de votre projet :",
+      "items": {
+        "feasibility": {
+          "bold": "Étude de Faisabilité & Stratégie :",
+          "text": "Analyse de marché, positionnement stratégique et optimisation du montage financier"
+        },
+        "regulatory": {
+          "bold": "Assistance Réglementaire et Administrative :",
+          "text": "Création d'entreprise, obtention des licences, et conformité légale au Maroc (guichet unique)"
+        },
+        "incentives": {
+          "bold": "Recherche et Négociation d'Incentives :",
+          "text": "Identification et mobilisation des aides à l'investissement (subventions, exonérations fiscales) pour maximiser votre retour sur investissement"
+        },
+        "operational": {
+          "bold": "Soutien Opérationnel :",
+          "text": "Accompagnement pour la recherche de locaux/terrains, le recrutement et la mise en place des structures de gestion"
+        },
+        "postInvest": {
+          "bold": "Suivi Post-Investissement :",
+          "text": "Monitoring de la performance, reporting et appui à l'expansion future"
+        }
+      }
+    }
+  },
+  "RecruitmentServices": {
+    "backButton": "← Retour",
+    "pageTitle": "Acquisition de Talents Stratégiques",
+    "intro": "Trouver les bons profils est crucial pour garantir la réussite opérationnelle et culturelle de votre implantation. AlphaBonus vous assure un recrutement ciblé, rapide et pérenne sur le marché marocain.",
+    "section1": {
+      "title": "Recrutement Ciblé et Sourcing Spécifique",
+      "items": {
+        "definition": "Définition précise des Profils recherchés",
+        "sourcing": "Sourcing Multi-canal pour atteindre les meilleurs talents",
+        "headhunting": "Chasse de Tête pour les postes stratégiques"
+      }
+    },
+    "section2": {
+      "title": "Évaluation Rigoureuse des Candidats",
+      "items": {
+        "interviews": "Entretiens Structurés et adaptés à votre culture d'entreprise",
+        "tests": "Tests Psychotechniques et de Personnalité",
+        "refCheck": "Vérification des Références"
+      }
+    },
+    "section3": {
+      "title": "Accompagnement à l'Intégration et Formalités",
+      "items": {
+        "negotiation": "Assistance à la Négociation Salariale",
+        "adminSupport": "Soutien Administratif (permis de travail pour profils étrangers)",
+        "onboarding": "Suivi d'Intégration (Onboarding) après l'embauche"
+      }
+    }
+  },
+  "TrainingServices": {
+    "backButton": "← Retour",
+    "pageTitle": "Développement des Talents & Renforcement des Compétences",
+    "intro": "Investir dans le capital humain est la clé d'une croissance durable. Nous concevons et délivrons des solutions de formation sur-mesure pour aligner les compétences de vos équipes avec vos objectifs stratégiques au Maroc.",
+    "section1": {
+      "title": "Ingénierie de la Formation Adaptée",
+      "items": {
+        "diagnosis": "Diagnostic des Besoins (DAP) et Conception de Parcours Personnalisés (techniques, managériaux, digitaux)",
+        "funding": "Mobilisation des Dispositifs de Financement (ex : OFPPT) pour optimiser votre budget formation"
+      }
+    },
+    "section2": {
+      "title": "Domaines d'Expertise Clés",
+      "categories": {
+        "softSkills": {
+          "title": "Compétences Humaines",
+          "items": {
+            "1": "Soft Skills & Management",
+            "2": "Leadership",
+            "3": "Communication interculturelle"
+          }
+        },
+        "hardSkills": {
+          "title": "Compétences Métier",
+          "items": {
+            "1": "Finance",
+            "2": "Gestion de projet",
+            "3": "Marketing"
+          }
+        },
+        "digitalSkills": {
+          "title": "Compétences Digitales",
+          "items": {
+            "1": "ERP",
+            "2": "Outils collaboratifs",
+            "3": "Transformation numérique"
+          }
+        }
+      }
+    },
+    "section3": {
+      "title": "Suivi et Évaluation",
+      "desc": "Nous offrons des formations dans différents formats pour répondre à vos besoins :",
+      "items": {
+        "formats": "Formations présentielles et à distance",
+        "coaching": "Coaching individuel personnalisé",
+        "impact": "Évaluation systématique de l'impact sur la performance"
+      }
+    }
+  }
+}

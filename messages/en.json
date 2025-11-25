@@ -1,0 +1,321 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "Alpha Bonus Lab": "Alpha Bonus Lab",
+    "Blog": "Blog",
+    "Contact": "Contact"
+  },
+  "AboutPage": {
+    "WhoWeAre": {
+      "title": "Who Are We?",
+      "altImage": "AlphaBonus Team",
+      "p1": "AlphaBonus is a Moroccan firm specializing in engineering and global support for companies and investors. Our mission is to transform your ambitions into concrete successes in Morocco.",
+      "p2": "We offer complete and integrated expertise, acting as a one-stop shop for securing investments, optimizing subsidies, digital transformation, talent strengthening, and strategic recruitment.",
+      "p3": "Our strength lies in our personalized approach, our in-depth knowledge of the Moroccan ecosystem (incentives, regulations), and our commitment to supporting you until your concrete objectives are met."
+    },
+    "Vision": {
+      "title": "Our Vision",
+      "text": "Our vision is to become the benchmark partner for companies and investors, actively contributing to a more competitive, innovative, and sustainable Moroccan economic fabric."
+    },
+    "Values": {
+      "title": "Our Values",
+      "subtitle": "Our action is guided by four fundamental pillars",
+      "items": {
+        "excellence": {
+          "title": "Excellence",
+          "desc": "Guaranteeing quality services, adapted and measurable."
+        },
+        "proximity": {
+          "title": "Proximity",
+          "desc": "Understanding the real needs of each client and establishing a lasting relationship of trust."
+        },
+        "innovation": {
+          "title": "Innovation",
+          "desc": "Proposing modern and effective solutions, particularly in digital transformation."
+        },
+        "engagement": {
+          "title": "Commitment",
+          "desc": "Supporting our clients End-to-End until the full realization of their projects."
+        }
+      }
+    },
+    "WhyUs": {
+      "title": "Why AlphaBonus?",
+      "text": "We offer unique expertise combining in-depth knowledge of the Moroccan regulatory framework (investment incentives) and an established network with key organizations. Our guarantee: confidentiality and reliability in the processing of your strategic data."
+    }
+  },
+
+  "AlphaLabPage": {
+    "Hero": {
+      "title": "Alpha Bonus Lab (ABL)",
+      "subtitle": "Incubator & Accelerator for Innovative Projects",
+      "question": "Do you have an idea, a prototype, or are you already in the launch phase?"
+    },
+    "Card": {
+      "title": "Alpha Bonus Lab supports you at every stage of your development!",
+      "description": "We offer complete support to transform your ambitions into concrete successes."
+    },
+    "Offers": {
+      "customSupport": {
+        "title": "Tailor-made support",
+        "desc": "To structure your project and accelerate your growth"
+      },
+      "incubation": {
+        "title": "Incubation and acceleration program",
+        "desc": "Adapted to your sector"
+      },
+      "domiciliation": {
+        "title": "Domiciliation services",
+        "desc": "And networking opportunities"
+      },
+      "community": {
+        "title": "A community of entrepreneurs",
+        "desc": "From various sectors, sharing the same ambitions"
+      }
+    },
+    "MainContent": {
+      "boxTitle": "At ALPHABONUS LAB, we believe in the power of the collective:",
+      "boxText": "Our startups and companies collaborate within dynamic economic hubs, fostering synergies, innovation, and business opportunities.",
+      "ctaText": "Join an ambitious and collaborative community, and take your project to the next level!",
+      "ctaButton": "Fill out the registration form"
+    }
+  },
+  "HeroSection": {
+    "title": "Supporting and Developing Your Projects in Morocco, from A to Z",
+    "subtitle": "Your Trusted Partner for Investment and Growth in Morocco",
+    "text": "Discover our End-to-End Support for Moroccan and International Investors",
+    "cta": "DISCOVER OUR SERVICES"
+  },
+   "ContactPage": {
+    "title": "Free Diagnostic",
+    "description": "Whether you have a question about state grants, need full support for your setup, or wish to optimize your internal organization, our experts are here to listen. Contact us today for a personalized diagnostic.",
+    "success": {
+      "title": "Thank you!",
+      "message": "We will contact you shortly to discuss your project."
+    },
+    "form": {
+      "firstName": "First Name *",
+      "lastName": "Last Name *",
+      "email": "Email *",
+      "phone": "Phone *",
+      "subject": "Subject *",
+      "message": "Message *",
+      "submitBtn": "REQUEST A FREE DIAGNOSTIC",
+      "placeholders": {
+        "firstName": "Ex. John",
+        "lastName": "Ex. Doe",
+        "email": "example@gmail.com",
+        "phone": "Enter Phone Number",
+        "subject": "Enter subject here...",
+        "message": "Enter your message here..."
+      }
+    },
+    "info": {
+      "addressLines": {
+        "line1": "17, Rue des Orangers, Ground Floor Office N° 03",
+        "line2": "Ain Sebaa, Casablanca"
+      },
+      "followUs": "Follow Us"
+    }
+  },
+  "ServicesPage": {
+    "title": "Our Services",
+    "subtitle": "Discover our complete and integrated solutions for your success",
+    "readMore": "Read more",
+    "Items": {
+      "investment": {
+        "title": "Investment Management & Subsidy Support",
+        "desc": "Support for obtaining state bonuses and subsidies"
+      },
+      "digital": {
+        "title": "Digital Transformation & Restructuring",
+        "desc": "Digitization and process restructuring"
+      },
+      "training": {
+        "title": "Training Center: Talent Development",
+        "desc": "Talent development and skills strengthening"
+      },
+      "recruitment": {
+        "title": "Recruitment Center: Strategic Talent Acquisition",
+        "desc": "Strategic talent acquisition for your company"
+      }
+    }
+  },
+  "Footer": {
+    "description": "Your trusted partner for investment and growth in Morocco",
+    "headers": {
+      "navigation": "Navigation",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "services": {
+      "investment": "Investment",
+      "digital": "Digital",
+      "training": "Training",
+      "recruitment": "Recruitment"
+    },
+    "contactInfo": {
+      "emailLabel": "Email:",
+      "phoneLabel": "Tel:",
+      "country": "Morocco"
+    },
+    "copyright": "© 2025 AlphaBonus. All rights reserved."
+  },
+  "DigitalTransformation": {
+    "backButton": "← Back",
+    "pageTitle": "Digital Transformation & Restructuring",
+    "items": {
+      "process": {
+        "title": "Process Digitalization",
+        "desc": "Efficiency gains and administrative workload reduction through modern digital solutions"
+      },
+      "erp": {
+        "title": "Integrated ERP Deployment",
+        "desc": "Unification of activity management (accounting, purchasing, HR, production, CRM) and improved data traceability"
+      },
+      "structuring": {
+        "title": "Process Structuring",
+        "desc": "Structuring and formalization of business processes with clear mapping and standardized procedures"
+      },
+      "collaboration": {
+        "title": "Implementation of Collaborative Tools",
+        "desc": "ERP, project management platforms, intranet, connected office suites for better collaboration"
+      },
+      "automation": {
+        "title": "Task Automation",
+        "desc": "Reduction of repetitive tasks thanks to digital solutions and ERP"
+      },
+      "dataDriven": {
+        "title": "Data-Driven Management",
+        "desc": "Dashboards, automated reporting, and Key Performance Indicators (KPIs) accessible in real-time"
+      },
+      "changeMgmt": {
+        "title": "Change Management",
+        "desc": "Training, internal communication, and development of a shared digital culture within your organization"
+      }
+    }
+  },
+  "InvestmentServices": {
+    "backButton": "← Back",
+    "pageTitle": "Investment Management & Subsidy Support",
+    "section1": {
+      "title": "Support for obtaining state grants and subsidies:",
+      "desc": "Maximize return on your capital. Our role is to secure and optimize public financial aid available in Morocco to significantly reduce your investment costs.",
+      "boxTitle": "Our services include:",
+      "items": {
+        "identification": "Identification of suitable programs to obtain a grant covering up to 30% of the investment program",
+        "assembly": "Complete investment file assembly: Investment report, detailed Business Plan compliant with agency expectations, Administrative & Technical file",
+        "followUp": "Follow-up and coordination with agencies until the disbursement of grants",
+        "reporting": "Regular reporting on file progress"
+      }
+    },
+    "section2": {
+      "title": "End-to-End Support for Moroccan and International Investors:",
+      "desc": "Invest in Morocco with peace of mind. Whether you are a Moroccan or foreign investor, AlphaBonus is your unique partner for successful setup and growth in Morocco.",
+      "boxTitle": "We manage the entire process, from the initial idea to the full operation of your project:",
+      "items": {
+        "feasibility": {
+          "bold": "Feasibility Study & Strategy:",
+          "text": "Market analysis, strategic positioning, and financial structure optimization"
+        },
+        "regulatory": {
+          "bold": "Regulatory and Administrative Assistance:",
+          "text": "Company creation, license acquisition, and legal compliance in Morocco (one-stop shop)"
+        },
+        "incentives": {
+          "bold": "Incentive Research & Negotiation:",
+          "text": "Identification and mobilization of investment aids (subsidies, tax exemptions) to maximize your ROI"
+        },
+        "operational": {
+          "bold": "Operational Support:",
+          "text": "Assistance in searching for premises/land, recruitment, and setting up management structures"
+        },
+        "postInvest": {
+          "bold": "Post-Investment Follow-up:",
+          "text": "Performance monitoring, reporting, and support for future expansion"
+        }
+      }
+    }
+  },
+  "RecruitmentServices": {
+    "backButton": "← Back",
+    "pageTitle": "Strategic Talent Acquisition",
+    "intro": "Finding the right profiles is crucial to ensuring the operational and cultural success of your establishment. AlphaBonus guarantees targeted, rapid, and sustainable recruitment in the Moroccan market.",
+    "section1": {
+      "title": "Targeted Recruitment & Specific Sourcing",
+      "items": {
+        "definition": "Precise definition of sought-after profiles",
+        "sourcing": "Multi-channel sourcing to reach top talent",
+        "headhunting": "Headhunting for strategic positions"
+      }
+    },
+    "section2": {
+      "title": "Rigorous Candidate Evaluation",
+      "items": {
+        "interviews": "Structured interviews adapted to your corporate culture",
+        "tests": "Psychometric and Personality Tests",
+        "refCheck": "Reference Checks"
+      }
+    },
+    "section3": {
+      "title": "Integration Support & Formalities",
+      "items": {
+        "negotiation": "Salary Negotiation Assistance",
+        "adminSupport": "Administrative Support (work permits for foreign profiles)",
+        "onboarding": "Integration Follow-up (Onboarding) after hiring"
+      }
+    }
+  },
+  "TrainingServices": {
+    "backButton": "← Back",
+    "pageTitle": "Talent Development & Skills Strengthening",
+    "intro": "Investing in human capital is key to sustainable growth. We design and deliver tailored training solutions to align your teams' skills with your strategic objectives in Morocco.",
+    "section1": {
+      "title": "Adapted Training Engineering",
+      "items": {
+        "diagnosis": "Needs Analysis (TNA) and Design of Personalized Paths (technical, managerial, digital)",
+        "funding": "Mobilization of Funding Mechanisms (e.g., OFPPT) to optimize your training budget"
+      }
+    },
+    "section2": {
+      "title": "Key Areas of Expertise",
+      "categories": {
+        "softSkills": {
+          "title": "Human Skills",
+          "items": {
+            "1": "Soft Skills & Management",
+            "2": "Leadership",
+            "3": "Intercultural Communication"
+          }
+        },
+        "hardSkills": {
+          "title": "Business Skills",
+          "items": {
+            "1": "Finance",
+            "2": "Project Management",
+            "3": "Marketing"
+          }
+        },
+        "digitalSkills": {
+          "title": "Digital Skills",
+          "items": {
+            "1": "ERP",
+            "2": "Collaborative Tools",
+            "3": "Digital Transformation"
+          }
+        }
+      }
+    },
+    "section3": {
+      "title": "Monitoring and Evaluation",
+      "desc": "We offer training in various formats to meet your needs:",
+      "items": {
+        "formats": "In-person and remote training",
+        "coaching": "Personalized individual coaching",
+        "impact": "Systematic evaluation of impact on performance"
+      }
+    }
+  }
+}
