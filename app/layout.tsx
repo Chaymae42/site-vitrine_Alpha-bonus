@@ -2,8 +2,8 @@ import type React from "react";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { NextIntlClientProvider, hasLocale } from "next-intl";
-import { getMessages } from "next-intl/server";
+import { NextIntlClientProvider} from "next-intl";
+import { getMessages, getLocale } from "next-intl/server";
 import Navigation from "@/components/navigation";
 
 // Configuration des fonts
@@ -20,12 +20,11 @@ export const metadata: Metadata = {
 // Definition du type des Props pour Next.js 15+
 type Props = {
   children: React.ReactNode;
-  params: Promise<{ locale: string }>; // params est une Promise
 };
 
-export default async function LocaleLayout({ children, params }: Props) {
+export default async function LocaleLayout({ children}: Props) {
   // 1. On attend que les paramètres soient chargés
-  const { locale } = await params;
+  const  locale  = await getLocale();
 
   // 2. Récupérer les traductions
   const messages = await getMessages();
